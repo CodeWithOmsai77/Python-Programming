@@ -470,24 +470,9 @@ Use the Python interpreter installed on your system. Some programs that read or 
 </p>
 
 
-## Run a Python Example
+## Environment and Dependency Notes
 
-From the repository root, run an individual script with:
-
-```bash
-python path/to/script.py
-```
-
-For a project with dependencies, create and activate a virtual environment before installing its requirements:
-
-```bash
-python -m venv .venv
-source .venv/bin/activate        # Linux / macOS / WSL
-# .venv\\Scripts\\activate     # Windows PowerShell
-python -m pip install -r requirements.txt
-```
-
-Not every learning chapter needs external packages or a requirements file. Use the commands that match the folder you are running.
+Most chapter files can be run individually with Python. Project-specific dependencies should be installed in an isolated virtual environment when needed; check the relevant project folder for any requirements or data files. Example outputs should be verified with representative inputs rather than assumed from the presence of a script.
 
 ## Practice and Validation Checklist
 
